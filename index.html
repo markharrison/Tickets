@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ticket booking demo</title>
+
+    <script>
+      (() => {
+        const param = new URLSearchParams(window.location.search).get(
+          "scoutTheme",
+        );
+        const theme =
+          param ||
+          (window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      })();
+    </script>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <strong>Event tickets</strong>
+
+        <button id="theme-toggle" type="button" aria-pressed="false">
+          Dark mode
+        </button>
+      </header>
+
+      <main>
+        <article class="ticket-card">
+          <p class="eyebrow">LIVE EVENT</p>
+          <h1>GitHub Community Night</h1>
+          <p class="details">Thursday &middot; 6:00pm &middot; London</p>
+
+          <p class="price">&pound;25</p>
+
+          <button
+            id="book-ticket"
+            class="primary-button"
+            type="button"
+            aria-haspopup="dialog"
+          >
+            Book ticket
+          </button>
+        </article>
+      </main>
+    </div>
+
+    <dialog
+      id="booking-dialog"
+      class="booking-dialog"
+      aria-labelledby="booking-title"
+      aria-describedby="booking-message"
+    >
+      <h2 id="booking-title">Ticket booking</h2>
+      <p id="booking-message">Demo only - no booking was made.</p>
+      <form method="dialog">
+        <button class="primary-button" type="submit" autofocus>Close</button>
+      </form>
+    </dialog>
+  </body>
+</html>
