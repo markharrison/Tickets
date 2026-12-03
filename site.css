@@ -122,6 +122,6 @@ html[data-theme="dark"] .theme-icon-sun {
   margin: 1.5rem 0;
 font-size: 2rem;
 font-weight: 700;
-color: #1b2537;
+  color: var(--cp-ticket-text);
 
 }
