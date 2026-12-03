@@ -32,8 +32,32 @@ button {
   color: var(--cp-ticket-text);
 }
 
+#theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.75rem;
+  flex-shrink: 0;
+}
+
+.theme-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.theme-icon-sun,
+html[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+
 .ticket-card {
-  min-width: 0;
+  min-width: 40rem;
   margin-top: 3rem;
   padding: 2rem;
   border: 1px solid var(--cp-ticket-border);
@@ -92,4 +116,12 @@ button {
 .booking-dialog p {
   margin: 0.75rem 0 1.25rem;
   color: var(--cp-muted-text);
+}
+
+.price{
+  margin: 1.5rem 0;
+font-size: 2rem;
+font-weight: 700;
+color: #1b2537;
+
 }
