@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--cp-page-background);
+  color: var(--cp-ticket-text);
+}
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--cp-ticket-border);
+  border-radius: 0.625rem;
+  font: inherit;
+  cursor: pointer;
+  background: var(--cp-card-background);
+  color: var(--cp-ticket-text);
+}
+
+#theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.75rem;
+  flex-shrink: 0;
+}
+
+.theme-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.theme-icon-sun,
+html[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+
+.ticket-card {
+  min-width: 0;
+  margin-top: 3rem;
+  padding: 2rem;
+  border: 1px solid var(--cp-ticket-border);
+  border-radius: 1rem;
+  background: var(--cp-card-background);
+  color: var(--cp-ticket-text);
+}
+
+.eyebrow {
+  color: var(--cp-muted-text);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.details {
+  color: var(--cp-muted-text);
+}
+
+.price {
+  margin: 1.5rem 0;
+}
+
+.primary-button {
+  border-color: var(--cp-button-accent);
+  background: var(--cp-button-accent);
+  color: var(--cp-on-accent);
+}
+
+.ticket-card .primary-button {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+}
+
+.booking-dialog {
+  width: 24rem;
+  max-width: calc(100% - 2rem);
+  padding: 1.5rem;
+  border: 1px solid var(--cp-ticket-border);
+  border-radius: 1rem;
+  background: var(--cp-card-background);
+  color: var(--cp-ticket-text);
+}
+
+.booking-dialog::backdrop {
+  background: var(--cp-page-background);
+  opacity: 0.8;
+}
+
+.booking-dialog h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.booking-dialog p {
+  margin: 0.75rem 0 1.25rem;
+  color: var(--cp-muted-text);
+}
+
+.price {
+margin: 1.5rem 0;
+font-size: 2rem;
+font-weight: 700;
+color: var(--cp-ticket-text);
+}  
